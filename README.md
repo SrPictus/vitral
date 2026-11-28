@@ -2,6 +2,8 @@
 
 A Spicetify theme for Spotify desktop in eight colors: Dark Blue, Pink, Purple, Red, Cyan, Lime, Black and White. The background stays in the color you pick, and the home page is rebuilt around a large greeting and search bar.
 
+⭐ If you like Vitral, a star on GitHub helps a lot: it's how other people find it.
+
 *[Versión en español más abajo](#español)*
 
 ## Colors
@@ -119,6 +121,8 @@ MIT. See [LICENSE](LICENSE).
 ## Español
 
 Tema de Spicetify para Spotify de escritorio en ocho colores: Dark Blue, Pink, Purple, Red, Cyan, Lime, Black y White; se elige en el desplegable de Marketplace. El fondo se mantiene en el color que elijas, y el inicio se rehace alrededor de un saludo grande y el buscador.
+
+⭐ Si te gusta Vitral, una estrella en GitHub ayuda mucho: así lo encuentra más gente.
 
 **Incluye:** inicio con saludo en tu idioma, mosaico de recientes, foto grande que se desvanece en playlists, álbumes y artistas, reproductor en píldora flotante, lista lateral compacta y ojos en el botón de play que siguen al cursor.
 
