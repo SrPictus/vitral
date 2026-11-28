@@ -152,12 +152,15 @@
         ty = (dy / distance) * reach;
         tw = Math.max(0, 1 - distance / 240);
       }
-      const dt = Math.min(64, now - last);
-      last = now;
+      // La hora del cuadro es la de cuando empezó, y puede ser anterior a la que anotó wake() desde el evento del
+      // ratón: con lag sale un dt negativo, k pasa a ser enorme y negativo y los ojos se disparan. Nunca bajo cero
+      const dt = Math.max(0, Math.min(64, now - last));
+      last = Math.max(last, now);
       const k = 1 - Math.exp(-dt / 55);
-      x += (tx - x) * k;
-      y += (ty - y) * k;
-      wide += (tw - wide) * k;
+      // (y por si acaso, nunca más allá de su recorrido: un tirón jamás los agranda)
+      x = Math.max(-1, Math.min(1, x + (tx - x) * k));
+      y = Math.max(-1, Math.min(1, y + (ty - y) * k));
+      wide = Math.max(0, Math.min(1, wide + (tw - wide) * k));
       render();
       // Cuando ya llegaron, el bucle se para hasta el siguiente movimiento
       if (Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(tw - wide) > 0.003) frame = requestAnimationFrame(step);

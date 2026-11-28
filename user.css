@@ -169,7 +169,8 @@ body,
   width: var(--vt-rail);
   overflow: hidden;
   border-radius: var(--vt-panel-radius);
-  background: rgba(var(--vt-main-rgb), 0.97);
+  /* Sólido del todo: al abrirse se monta sobre el inicio, y con un poco de transparencia se veía el saludo detrás */
+  background: var(--vt-main);
   box-shadow: var(--vt-edge);
   contain: layout paint;
   /* Espera un instante para no abrirse al cruzarla sin querer */
@@ -241,8 +242,10 @@ html:not(.no-focus-outline) #Desktop_LeftSidebar_Id > nav:focus-within :is(.xyKG
 }
 
 /* El ancho lo controla el riel: sin arrastrar, contraer ni ampliar */
+/* (solo el botón de ampliar: dentro de una carpeta, la flecha de volver, el nombre de la carpeta y su menú
+   también son de este tipo y tienen que verse) */
 #Desktop_LeftSidebar_Id .LayoutResizer__resize-bar,
-#Desktop_LeftSidebar_Id .main-yourLibraryX-header [data-encore-id="buttonTertiary"] {
+#Desktop_LeftSidebar_Id .main-yourLibraryX-headerContent > :not(.main-yourLibraryX-collapseButton) > [data-encore-id="buttonTertiary"] {
   display: none !important;
 }
 
