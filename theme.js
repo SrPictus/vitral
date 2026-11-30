@@ -3,6 +3,23 @@
   const root = document.documentElement;
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Aviso de mudanza (una sola vez): este repositorio queda archivado y Vitral sigue en Pic'studio
+  (function movedNotice(tries = 0) {
+    try { if (localStorage.getItem("vitral:moved-notice")) return; } catch { return; }
+    if (!window.Spicetify?.PopupModal?.display) { if (tries < 40) setTimeout(() => movedNotice(tries + 1), 500); return; }
+    const box = document.createElement("div");
+    box.style.cssText = "line-height:1.55;font-size:14px;display:grid;gap:12px";
+    box.innerHTML = `
+      <p><b>Vitral has moved to Pic'studio</b>, together with Starry Night and the SrPictus extensions. This copy won't get any more updates.</p>
+      <p>To keep getting them: open <b>Marketplace → Themes</b>, search <b>Vitral</b> and install the one from <b>Pic-studio</b>. Your colors stay the same.</p>
+      <hr style="border:0;border-top:1px solid rgba(255,255,255,.15)">
+      <p><b>Vitral se ha mudado a Pic'studio</b>, junto con Starry Night y las extensiones de SrPictus. Esta copia ya no recibirá novedades.</p>
+      <p>Para seguir recibiéndolas: abre <b>Marketplace → Temas</b>, busca <b>Vitral</b> e instala el de <b>Pic-studio</b>. Tus colores se quedan igual.</p>
+      <p><a href="https://github.com/SrPictus/Pic-studio" style="text-decoration:underline">github.com/SrPictus/Pic-studio</a></p>`;
+    Spicetify.PopupModal.display({ title: "Vitral → Pic'studio", content: box, isLarge: false });
+    try { localStorage.setItem("vitral:moved-notice", "1"); } catch {}
+  })();
+
   // Las fuentes no bloquean el arranque: entran cuando ya se pintó la interfaz
   const fonts = document.createElement("link");
   fonts.rel = "stylesheet";
