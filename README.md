@@ -1,8 +1,8 @@
 # Vitral
 
-> **Vitral has moved to [Pic'studio](https://github.com/SrPictus/Pic-studio).** This repository is archived and won't get updates. In Marketplace → Themes, install the Vitral from Pic-studio to keep getting them.
+> **Vitral now lives in [Pic'studio](https://github.com/SrPictus/Pic-studio/tree/main/themes/vitral).** This copy won't get updates anymore. Reinstall it from Marketplace → Themes → Vitral.
 >
-> **Vitral se ha mudado a [Pic'studio](https://github.com/SrPictus/Pic-studio).** Este repositorio está archivado y ya no recibe novedades. En Marketplace → Temas, instala el Vitral de Pic-studio para seguir recibiéndolas.
+> **Vitral ahora está en [Pic'studio](https://github.com/SrPictus/Pic-studio/tree/main/themes/vitral).** Esta copia ya no recibe novedades. Reinstálalo desde Marketplace → Temas → Vitral.
 
 A Spicetify theme for Spotify desktop in eight colors: Dark Blue, Pink, Purple, Red, Cyan, Lime, Black and White. The background stays in the color you pick, and the home page is rebuilt around a large greeting and search bar.
 
